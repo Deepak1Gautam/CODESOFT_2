@@ -22,14 +22,6 @@ A modern and responsive landing page built using HTML, CSS and JavaScript.
 
 ---
 
-## 📸 Preview
-
-<p align="center">
-<img src="assets/landing-page.png" width="100%">
-</p>
-
----
-
 # 📌 About Project
 
 This project is a modern responsive landing page developed using HTML, CSS and JavaScript.
