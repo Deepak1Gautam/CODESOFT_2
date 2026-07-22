@@ -9,7 +9,7 @@ A modern and responsive landing page built using HTML, CSS and JavaScript.
 </p>
 
 <p align="center">
-  <a href="codesoft-2.vercel.app">
+  <a href="https://codesoft-2.vercel.app">
     <img src="https://img.shields.io/badge/🚀_Live_Demo-Visit_Website-success?style=for-the-badge"/>
   </a>
 </p>
