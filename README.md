@@ -5,7 +5,7 @@ A modern and responsive landing page built using HTML, CSS and JavaScript.
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&color=00C4FF&center=true&vCenter=true&width=700&lines=Modern+Landing+Page;Responsive+Design;HTML+%7C+CSS+%7C+JavaScript;Smooth+Animations+%26+Clean+UI" alt="Typing SVG" />
+  <img src="landing-page.png" width="100%">
 </p>
 
 <p align="center">
